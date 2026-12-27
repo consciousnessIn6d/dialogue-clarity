@@ -1,0 +1,871 @@
+{
+  "probability_absolute_tolerance": 1e-07,
+  "phases": {
+    "source_baselines": {
+      "complete": true,
+      "cases": {
+        "bigram_balanced_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "bigram_balanced_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "bigram_none_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "bigram_none_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "majority": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "minilm_none_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "minilm_none_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "unigram_balanced_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "unigram_balanced_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "unigram_none_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "unigram_none_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        }
+      },
+      "figures": {
+        "comparison.png": {
+          "png_exists": true,
+          "pdf_exists": true
+        }
+      },
+      "byte_identical_predictions": 11,
+      "equivalent_predictions": 11,
+      "identical_metrics": 11,
+      "identical_confusions": 11,
+      "maximum_probability_delta": 0.0
+    },
+    "source_segmentation": {
+      "complete": true,
+      "cases": {
+        "A": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "B": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "C": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "D": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 361,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        }
+      },
+      "figures": {
+        "comparison.png": {
+          "png_exists": true,
+          "pdf_exists": true
+        }
+      },
+      "byte_identical_predictions": 4,
+      "equivalent_predictions": 4,
+      "identical_metrics": 4,
+      "identical_confusions": 4,
+      "maximum_probability_delta": 0.0
+    },
+    "target_transfer": {
+      "complete": true,
+      "cases": {
+        "adapted_minilm_balanced_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "adapted_minilm_balanced_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "adapted_minilm_none_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "adapted_minilm_none_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "bigram_balanced_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "bigram_balanced_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "bigram_none_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "bigram_none_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "direct_minilm": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "direct_tfidf": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "length_balanced_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "length_balanced_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "length_none_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "length_none_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "majority": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "unigram_balanced_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "unigram_balanced_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "unigram_none_C0.1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "unigram_none_C1": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        }
+      },
+      "figures": {
+        "comparison.png": {
+          "png_exists": true,
+          "pdf_exists": true
+        },
+        "length_diagnostic.png": {
+          "png_exists": true,
+          "pdf_exists": true
+        }
+      },
+      "byte_identical_predictions": 19,
+      "equivalent_predictions": 19,
+      "identical_metrics": 19,
+      "identical_confusions": 19,
+      "maximum_probability_delta": 0.0
+    },
+    "target_efficiency": {
+      "complete": true,
+      "cases": {
+        "p100_bigram": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p100_length": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p100_majority": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p100_minilm": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p10_bigram": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p10_length": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p10_majority": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p10_minilm": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p30_bigram": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p30_length": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p30_majority": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "p30_minilm": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 5420,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        }
+      },
+      "figures": {
+        "class_curves.png": {
+          "png_exists": true,
+          "pdf_exists": true
+        },
+        "learning_curve.png": {
+          "png_exists": true,
+          "pdf_exists": true
+        }
+      },
+      "byte_identical_predictions": 12,
+      "equivalent_predictions": 12,
+      "identical_metrics": 12,
+      "identical_confusions": 12,
+      "maximum_probability_delta": 0.0
+    },
+    "official_test": {
+      "complete": true,
+      "cases": {
+        "source/bigram_balanced": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 308,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "source/bigram_none": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 308,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "source/majority": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 308,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "source/minilm_balanced": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 308,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "source/minilm_none": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 308,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "source/segmented_balanced": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 308,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "source/segmented_none": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 308,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "source/unigram_balanced": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 308,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "source/unigram_none": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 308,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/bigram": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/direct_minilm": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/direct_tfidf": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/length": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/majority": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/minilm": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/p10_bigram": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/p10_length": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/p10_majority": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/p10_minilm": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/p30_bigram": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/p30_length": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/p30_majority": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/p30_minilm": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        },
+        "target/unigram": {
+          "byte_identical": true,
+          "order_and_gold_identical": true,
+          "n_rows": 1720,
+          "prediction_disagreements": 0,
+          "other_columns_identical": true,
+          "maximum_probability_delta": 0.0,
+          "equivalent": true,
+          "metrics.json_identical": true,
+          "confusion.csv_identical": true
+        }
+      },
+      "figures": {
+        "efficiency.png": {
+          "png_exists": true,
+          "pdf_exists": true
+        },
+        "efficiency_compliance.png": {
+          "png_exists": true,
+          "pdf_exists": true
+        },
+        "efficiency_refusal.png": {
+          "png_exists": true,
+          "pdf_exists": true
+        }
+      },
+      "byte_identical_predictions": 24,
+      "equivalent_predictions": 24,
+      "identical_metrics": 24,
+      "identical_confusions": 24,
+      "maximum_probability_delta": 0.0
+    }
+  }
+}

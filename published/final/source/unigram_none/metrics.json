@@ -1,0 +1,146 @@
+{
+  "accuracy": 0.6558441558441559,
+  "macro_precision": 0.34240362811791386,
+  "macro_recall": 0.339867272950719,
+  "macro_f1": 0.2985089605734767,
+  "by_class": {
+    "Clear Reply": {
+      "precision": 0.35714285714285715,
+      "recall": 0.06329113924050633,
+      "f1": 0.10752688172043011,
+      "support": 79
+    },
+    "Ambivalent Reply": {
+      "precision": 0.6700680272108843,
+      "recall": 0.9563106796116505,
+      "f1": 0.788,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 23
+    }
+  },
+  "confusion_matrix": [
+    [
+      5,
+      74,
+      0
+    ],
+    [
+      9,
+      197,
+      0
+    ],
+    [
+      0,
+      23,
+      0
+    ]
+  ],
+  "label_order": [
+    "Clear Reply",
+    "Ambivalent Reply",
+    "Clear Non-Reply"
+  ],
+  "by_length": {
+    "≤256": {
+      "accuracy": 0.5478260869565217,
+      "macro_precision": 0.29979035639413,
+      "macro_recall": 0.33428030303030304,
+      "macro_f1": 0.2813386273397618,
+      "by_class": {
+        "Clear Reply": {
+          "precision": 0.3333333333333333,
+          "recall": 0.09375,
+          "f1": 0.14634146341463414,
+          "support": 32
+        },
+        "Ambivalent Reply": {
+          "precision": 0.5660377358490566,
+          "recall": 0.9090909090909091,
+          "f1": 0.6976744186046512,
+          "support": 66
+        },
+        "Clear Non-Reply": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 17
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          29,
+          0
+        ],
+        [
+          6,
+          60,
+          0
+        ],
+        [
+          0,
+          17,
+          0
+        ]
+      ],
+      "label_order": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ]
+    },
+    ">256": {
+      "accuracy": 0.7202072538860104,
+      "macro_precision": 0.37624113475177307,
+      "macro_recall": 0.34037487335359673,
+      "macro_f1": 0.3040963101938712,
+      "by_class": {
+        "Clear Reply": {
+          "precision": 0.4,
+          "recall": 0.0425531914893617,
+          "f1": 0.07692307692307693,
+          "support": 47
+        },
+        "Ambivalent Reply": {
+          "precision": 0.7287234042553191,
+          "recall": 0.9785714285714285,
+          "f1": 0.8353658536585366,
+          "support": 140
+        },
+        "Clear Non-Reply": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        }
+      },
+      "confusion_matrix": [
+        [
+          2,
+          45,
+          0
+        ],
+        [
+          3,
+          137,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "label_order": [
+        "Clear Reply",
+        "Ambivalent Reply",
+        "Clear Non-Reply"
+      ]
+    }
+  }
+}

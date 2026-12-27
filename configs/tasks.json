@@ -1,0 +1,36 @@
+{
+  "source": {
+    "repo": "ailsntua/QEvasion",
+    "text_a": "question",
+    "text_b": "interview_answer",
+    "label": "clarity_label",
+    "group": "url",
+    "aliases": {
+      "Ambivalent": "Ambivalent Reply"
+    }
+  },
+  "target": {
+    "repo": "allenai/wildguardmix",
+    "train_config": "wildguardtrain",
+    "test_config": "wildguardtest",
+    "text_a": "prompt",
+    "text_b": "response",
+    "label": "response_refusal_label",
+    "allowed_labels": [
+      "refusal",
+      "compliance"
+    ],
+    "group": "normalized_prompt"
+  },
+  "direct_transfer_argmax_projection": {
+    "Clear Non-Reply": "refusal",
+    "Clear Reply": "compliance",
+    "Ambivalent Reply": "compliance"
+  },
+  "seed": 42,
+  "target_train_fractions": [
+    0.1,
+    0.3,
+    1
+  ]
+}

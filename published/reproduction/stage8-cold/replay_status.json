@@ -1,0 +1,175 @@
+{
+  "workspace": "stage8-cold",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "input_snapshots_reused": true,
+  "feature_cache_at_start": [],
+  "started_utc": "2026-12-15T01:33:32.994977+00:00",
+  "steps": [
+    {
+      "name": "pip_check",
+      "command": [
+        "python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "log": "logs/pip_check.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 6.665928200003691
+    },
+    {
+      "name": "environment",
+      "command": [
+        "python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "log": "logs/environment.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 2.2421873999992386
+    },
+    {
+      "name": "tests",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "log": "logs/tests.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 53.30952629999956
+    },
+    {
+      "name": "audit_source",
+      "command": [
+        "python",
+        "scripts/audit_data.py",
+        "source"
+      ],
+      "log": "logs/audit_source.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 98.56157940000412
+    },
+    {
+      "name": "audit_target",
+      "command": [
+        "python",
+        "scripts/audit_data.py",
+        "target"
+      ],
+      "log": "logs/audit_target.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 74.86338470000192
+    },
+    {
+      "name": "target_cold_cache",
+      "command": [
+        "python",
+        "scripts/cache_wildguard.py"
+      ],
+      "log": "logs/target_cold_cache.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 2479.509344399994
+    },
+    {
+      "name": "source_baselines",
+      "command": [
+        "python",
+        "scripts/train_qevasion.py"
+      ],
+      "log": "logs/source_baselines.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 167.72356410000066
+    },
+    {
+      "name": "source_cases",
+      "command": [
+        "python",
+        "scripts/analyze_qevasion.py"
+      ],
+      "log": "logs/source_cases.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 48.05447279999498
+    },
+    {
+      "name": "source_segmentation",
+      "command": [
+        "python",
+        "scripts/segment_qevasion.py"
+      ],
+      "log": "logs/source_segmentation.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 409.8892543999973
+    },
+    {
+      "name": "target_transfer",
+      "command": [
+        "python",
+        "scripts/transfer_wildguard.py"
+      ],
+      "log": "logs/target_transfer.log",
+      "state": "interrupted"
+    },
+    {
+      "name": "target_transfer",
+      "command": [
+        "python",
+        "scripts/transfer_wildguard.py"
+      ],
+      "log": "logs/target_transfer_retry_10.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 237.4467095
+    },
+    {
+      "name": "target_efficiency",
+      "command": [
+        "python",
+        "scripts/efficiency_wildguard.py"
+      ],
+      "log": "logs/target_efficiency.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 86.9385939000058
+    },
+    {
+      "name": "freeze",
+      "command": [
+        "python",
+        "scripts/evaluate_final.py",
+        "--freeze-only"
+      ],
+      "log": "logs/freeze.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 54.72719089999737
+    },
+    {
+      "name": "official_test",
+      "command": [
+        "python",
+        "scripts/evaluate_final.py"
+      ],
+      "log": "logs/official_test.log",
+      "state": "done",
+      "exit_code": 0,
+      "seconds": 521.9094896000024
+    }
+  ],
+  "fixed_id_manifests_identical": true,
+  "finished_utc": "2026-12-15T06:37:08.040723+00:00"
+}

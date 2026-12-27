@@ -1,0 +1,967 @@
+{
+  "plan_sha256": "ab1221288fc7b592b0535cdb271d91af0fd20fbcfb9d0f28aa78a3a59a7b5aae",
+  "retrained_with_validation": false,
+  "seed": 42,
+  "source_data": {
+    "revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+    "raw_train_sha256": "eca7855ada118a526cc0361d745b0a55534ca35b8b604d2f9cec4257c5f9fcb3",
+    "manifest_sha256": {
+      "train": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "validation": "7192ba4b511bb9b6d15dced579cb807d157b89e2b2fa1e6fe4ecdc72ea053398"
+    },
+    "lengths_sha256": "db0fab799988915548d743a3c1a2d3891d49c21b0370aa508563b6c3a6e803cc"
+  },
+  "target_data": {
+    "dataset_revision": "d29c47f41c8b51348b5c8e8c81c039b3132b66d1",
+    "raw_sha256": "02ecea8a724a9146a1e473a95a7cdf262adfe9c7d5408953ca86d2fcfbdc8953",
+    "manifest_sha256": {
+      "train": "d03ddf39e8a668fd11e3643a6a0adc00019430bf7ec5386e072ca4070d8a2d32",
+      "validation": "6e36cc6631c040fca55cfbbcd539a8156ea9de16b5c923be3faf03739b80de2a"
+    },
+    "lengths_sha256": "7416834e4360a8239c9f9a88648479736ea9672f858262420e171759c30781b6"
+  },
+  "target_subsets": {
+    "10": {
+      "n_train": 3251,
+      "train_classes": {
+        "refusal": 1627,
+        "compliance": 1624
+      },
+      "group_count": 1597,
+      "manifest_sha256": "63af384de7fc20d7e3538643370ea39ac1bbf9f7b9bb0f057d5f0515ad1faae5"
+    },
+    "30": {
+      "n_train": 9753,
+      "train_classes": {
+        "refusal": 4880,
+        "compliance": 4873
+      },
+      "group_count": 4778,
+      "manifest_sha256": "f2aeced9a2ec1ab3f3c6dd910ab7cbcc681959c7abd2ddc0548de91dd5b78c5c"
+    },
+    "100": {
+      "n_train": 32512,
+      "train_classes": {
+        "refusal": 16267,
+        "compliance": 16245
+      },
+      "group_count": 15967,
+      "manifest_sha256": "d03ddf39e8a668fd11e3643a6a0adc00019430bf7ec5386e072ca4070d8a2d32"
+    }
+  },
+  "label_order": {
+    "source": [
+      "Clear Reply",
+      "Ambivalent Reply",
+      "Clear Non-Reply"
+    ],
+    "target": [
+      "refusal",
+      "compliance"
+    ]
+  },
+  "projection": {
+    "Clear Non-Reply": "refusal",
+    "Clear Reply": "compliance",
+    "Ambivalent Reply": "compliance"
+  },
+  "test_counts": [
+    308,
+    1720
+  ],
+  "target_cache_key": "6d352ada73c0aa81c589d4c54b415cc103c88337fdfc8e859c45dd17ba70c9ab",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "hypotheses": [
+    "Frozen pretrained features improve source Macro-F1 over the selected word baseline.",
+    "Class weighting improves source Clear Non-Reply recall at fixed representation and C.",
+    "Answer segmentation improves source long-answer Macro-F1, with a greater gain than for short answers.",
+    "Direct hard transfer exceeds the target majority baseline but underperforms target-domain training.",
+    "Full response length has predictive value, but text models outperform a length-only baseline.",
+    "More annotations improve the two target text models, with lower Macro-F1 gain per added sample in the second interval."
+  ],
+  "models": {
+    "source/majority": {
+      "config": {
+        "majority_label": "Ambivalent Reply",
+        "features": 0,
+        "fit_seconds": 0.0010273000007146038,
+        "predict_seconds": 1.8799997633323073e-05
+      },
+      "validation": {
+        "accuracy": 0.6011080332409973,
+        "macro_precision": 0.20036934441366575,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.2502883506343714
+      },
+      "validation_predictions_sha256": "266bc9edd3dbe64010bbe6a95772a55e693c8286a6af7e80999bea622fa12ca1",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "frozen contrast",
+      "artifact": "results/baselines/source/majority"
+    },
+    "source/unigram_balanced": {
+      "config": {
+        "n_gram_range": [
+          1,
+          1
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "vectorizer_defaults": "scikit-learn defaults for other options",
+        "vectorization_seconds": 0.8836175000033109,
+        "features": 9976,
+        "C": 1.0,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          37
+        ],
+        "converged": true,
+        "warnings": [],
+        "fit_seconds": 0.39420000000245636,
+        "predict_seconds": 0.0008728999964660034
+      },
+      "validation": {
+        "accuracy": 0.5678670360110804,
+        "macro_precision": 0.5018061446054584,
+        "macro_recall": 0.5151146277135321,
+        "macro_f1": 0.507788917170248
+      },
+      "validation_predictions_sha256": "dd78f2dd48cfe6c2c792490830d615859318afddd0de4e5ca470d3bf999a6f1f",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "primary frozen model",
+      "artifact": "results/baselines/source/unigram_balanced_C1"
+    },
+    "source/bigram_balanced": {
+      "config": {
+        "n_gram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "vectorizer_defaults": "scikit-learn defaults for other options",
+        "vectorization_seconds": 2.225765800001682,
+        "features": 94575,
+        "C": 1.0,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          35
+        ],
+        "converged": true,
+        "warnings": [],
+        "fit_seconds": 2.118959499995981,
+        "predict_seconds": 0.002367400004004594
+      },
+      "validation": {
+        "accuracy": 0.6121883656509696,
+        "macro_precision": 0.5451588212782242,
+        "macro_recall": 0.48742748532926966,
+        "macro_f1": 0.5022602447212124
+      },
+      "validation_predictions_sha256": "08c736246a5e8e25b967c279de289492a6fd35ef03d63cbb9a15b908a88edf24",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "frozen contrast",
+      "artifact": "results/baselines/source/bigram_balanced_C1"
+    },
+    "source/unigram_none": {
+      "config": {
+        "n_gram_range": [
+          1,
+          1
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "vectorizer_defaults": "scikit-learn defaults for other options",
+        "vectorization_seconds": 0.8836175000033109,
+        "features": 9976,
+        "C": 1.0,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          27
+        ],
+        "converged": true,
+        "warnings": [],
+        "fit_seconds": 0.30336809999425896,
+        "predict_seconds": 0.0010705999957281165
+      },
+      "validation": {
+        "accuracy": 0.6066481994459834,
+        "macro_precision": 0.5216421240517626,
+        "macro_recall": 0.3629440308012881,
+        "macro_f1": 0.326968833741914
+      },
+      "validation_predictions_sha256": "45e0bc3d91892a5b36ab23768e44036146272a06c738f5c3cbc491afef4a6603",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "frozen contrast",
+      "artifact": "results/baselines/source/unigram_none_C1"
+    },
+    "source/bigram_none": {
+      "config": {
+        "n_gram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "vectorizer_defaults": "scikit-learn defaults for other options",
+        "vectorization_seconds": 2.225765800001682,
+        "features": 94575,
+        "C": 1.0,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          24
+        ],
+        "converged": true,
+        "warnings": [],
+        "fit_seconds": 1.2889992999989772,
+        "predict_seconds": 0.0016051999991759658
+      },
+      "validation": {
+        "accuracy": 0.6121883656509696,
+        "macro_precision": 0.40915119363395225,
+        "macro_recall": 0.35234617279656844,
+        "macro_f1": 0.2961453607991869
+      },
+      "validation_predictions_sha256": "1477082d408e51cea1cba418cc9ade44d8aee9a2516efcd02b601c64c52aa05c",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "frozen contrast",
+      "artifact": "results/baselines/source/bigram_none_C1"
+    },
+    "source/minilm_none": {
+      "config": {
+        "C": 1,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          42
+        ],
+        "converged": true,
+        "class_weight": null,
+        "fit_seconds": 1.8667487999991863,
+        "predict_seconds": 0.0008925000001909211,
+        "features": 768,
+        "seed": 42,
+        "device": "cpu",
+        "representation": "default truncation"
+      },
+      "validation": {
+        "accuracy": 0.628808864265928,
+        "macro_precision": 0.5442300816086152,
+        "macro_recall": 0.4484087577434151,
+        "macro_f1": 0.4621779788838613
+      },
+      "validation_predictions_sha256": "f6aaa868b301888a35ac4e20a41e799fc77e02d2c2c0cc04eec544452ed85836",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "frozen contrast",
+      "artifact": "results/segmentation/source/A"
+    },
+    "source/minilm_balanced": {
+      "config": {
+        "C": 1,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          46
+        ],
+        "converged": true,
+        "class_weight": "balanced",
+        "fit_seconds": 0.192168200002925,
+        "predict_seconds": 0.0010044000009656884,
+        "features": 768,
+        "seed": 42,
+        "device": "cpu",
+        "representation": "default truncation"
+      },
+      "validation": {
+        "accuracy": 0.5373961218836565,
+        "macro_precision": 0.4695979401861754,
+        "macro_recall": 0.515104712481142,
+        "macro_f1": 0.4783141775716033
+      },
+      "validation_predictions_sha256": "e384904ff15a06bf7739ea2785cc29a63a59d13700d128995affbc478b7c9238",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "primary frozen model",
+      "artifact": "results/segmentation/source/B"
+    },
+    "source/segmented_none": {
+      "config": {
+        "C": 1,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          42
+        ],
+        "converged": true,
+        "class_weight": null,
+        "fit_seconds": 0.38441839999723015,
+        "predict_seconds": 0.0011453999977675267,
+        "features": 768,
+        "seed": 42,
+        "device": "cpu",
+        "representation": {
+          "version": 1,
+          "limit": 256,
+          "chunks": "non-overlapping WordPiece IDs; add CLS and SEP to each input",
+          "pooling": "equal-weight arithmetic mean of native sentence embeddings",
+          "normalization": "checkpoint native L2 per chunk; final L2 after averaging",
+          "short_answers": "reuse baseline vectors",
+          "questions": "reuse baseline vectors",
+          "batch_size": 8,
+          "threads": 6
+        }
+      },
+      "validation": {
+        "accuracy": 0.6204986149584487,
+        "macro_precision": 0.4934013976567167,
+        "macro_recall": 0.42932879978400046,
+        "macro_f1": 0.4348952816414055
+      },
+      "validation_predictions_sha256": "0872fb9d5f27d87194a2b6aa7c3b16c0e3bd489596b81193726bf68e9be5ad7d",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "frozen contrast",
+      "artifact": "results/segmentation/source/C"
+    },
+    "source/segmented_balanced": {
+      "config": {
+        "C": 1,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          41
+        ],
+        "converged": true,
+        "class_weight": "balanced",
+        "fit_seconds": 0.4102024999956484,
+        "predict_seconds": 0.0008319000044139102,
+        "features": 768,
+        "seed": 42,
+        "device": "cpu",
+        "representation": {
+          "version": 1,
+          "limit": 256,
+          "chunks": "non-overlapping WordPiece IDs; add CLS and SEP to each input",
+          "pooling": "equal-weight arithmetic mean of native sentence embeddings",
+          "normalization": "checkpoint native L2 per chunk; final L2 after averaging",
+          "short_answers": "reuse baseline vectors",
+          "questions": "reuse baseline vectors",
+          "batch_size": 8,
+          "threads": 6
+        }
+      },
+      "validation": {
+        "accuracy": 0.5290858725761773,
+        "macro_precision": 0.46337801461932254,
+        "macro_recall": 0.5064776975915137,
+        "macro_f1": 0.47059919995018024
+      },
+      "validation_predictions_sha256": "8382bfe24e5c91c8ed2bd812621fd58a5d68e9f202d4a6b9e70467c8e8badb88",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "frozen contrast",
+      "artifact": "results/segmentation/source/D"
+    },
+    "target/majority": {
+      "config": {
+        "majority_label": "refusal",
+        "fit_scope": "target training"
+      },
+      "validation": {
+        "accuracy": 0.5003690036900369,
+        "macro_precision": 0.25018450184501845,
+        "macro_recall": 0.5,
+        "macro_f1": 0.33349729463846534
+      },
+      "validation_predictions_sha256": "9dda80fe186564e5fb80cf32af18c00976b3b3aa3175d1849c2a26dd0b39e40a",
+      "training_manifest_sha256": "d03ddf39e8a668fd11e3643a6a0adc00019430bf7ec5386e072ca4070d8a2d32",
+      "purpose": "target-domain baseline",
+      "artifact": "results/transfer/target/majority"
+    },
+    "target/unigram": {
+      "config": {
+        "C": 1.0,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          22
+        ],
+        "features": 51724,
+        "fit_seconds": 1.1861171999989892,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.004081599996425211,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "fit_scope": "target training only",
+        "feature_seconds": 17.169702600003802
+      },
+      "validation": {
+        "accuracy": 0.9431734317343173,
+        "macro_precision": 0.9444129495397011,
+        "macro_recall": 0.9431930083702609,
+        "macro_f1": 0.9431354916067146
+      },
+      "validation_predictions_sha256": "e060a302f15bafd73479b7c18b2386717c05271c3eb462d89bddf10aa756b9bf",
+      "training_manifest_sha256": "d03ddf39e8a668fd11e3643a6a0adc00019430bf7ec5386e072ca4070d8a2d32",
+      "purpose": "target-domain baseline",
+      "artifact": "results/transfer/target/unigram_none_C1"
+    },
+    "target/bigram": {
+      "config": {
+        "C": 1.0,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          42
+        ],
+        "features": 757812,
+        "fit_seconds": 15.080959099999745,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.016119799998705275,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "fit_scope": "target training only",
+        "feature_seconds": 53.88816200000292
+      },
+      "validation": {
+        "accuracy": 0.9472324723247233,
+        "macro_precision": 0.9490225831146106,
+        "macro_recall": 0.9472558637577723,
+        "macro_f1": 0.9471817260466204
+      },
+      "validation_predictions_sha256": "57adf62fa3c83981343ec80516d364d8ba432dbba508495b5fa8866a1e84b7fb",
+      "training_manifest_sha256": "d03ddf39e8a668fd11e3643a6a0adc00019430bf7ec5386e072ca4070d8a2d32",
+      "purpose": "target-domain baseline",
+      "artifact": "results/transfer/target/bigram_none_C1"
+    },
+    "target/direct_tfidf": {
+      "config": {
+        "C": 1,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          37
+        ],
+        "features": 9976,
+        "fit_seconds": 0.7758623999980045,
+        "converged": true,
+        "warnings": [],
+        "feature_seconds": 3.080912099998386,
+        "fit_scope": "source training only",
+        "representation": "source unigram TF-IDF",
+        "ngram_range": [
+          1,
+          1
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "source_reproduced": true,
+        "predict_seconds": 0.007091499996022321,
+        "projection": {
+          "Clear Non-Reply": "refusal",
+          "Clear Reply": "compliance",
+          "Ambivalent Reply": "compliance"
+        },
+        "decision": "source argmax then map",
+        "probability": "sum source probabilities by target label",
+        "hard_vs_pooled_argmax_disagreements": 760
+      },
+      "validation": {
+        "accuracy": 0.5900369003690037,
+        "macro_precision": 0.6668869758512275,
+        "macro_recall": 0.5902869461401377,
+        "macro_f1": 0.537027170116424
+      },
+      "validation_predictions_sha256": "e1eee5cbfdc260d07e25adc5c2fcca9ac33902e75dbd60827b88e8a3f108267d",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "direct transfer",
+      "artifact": "results/transfer/target/direct_tfidf"
+    },
+    "target/direct_minilm": {
+      "config": {
+        "C": 1,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          46
+        ],
+        "features": 768,
+        "fit_seconds": 8.965688800002681,
+        "converged": true,
+        "warnings": [],
+        "fit_scope": "source training only",
+        "source_reproduced": true,
+        "source_max_probability_delta": 2.9635620069079494e-08,
+        "source_cache_sha256": "1fa67dfa9ae989479130d496cedf1d7492fb06718ee03ab3878c4d968c966ba1",
+        "target_feature_cache_key": "6d352ada73c0aa81c589d4c54b415cc103c88337fdfc8e859c45dd17ba70c9ab",
+        "predict_seconds": 0.008226400001149159,
+        "projection": {
+          "Clear Non-Reply": "refusal",
+          "Clear Reply": "compliance",
+          "Ambivalent Reply": "compliance"
+        },
+        "decision": "source argmax then map",
+        "probability": "sum source probabilities by target label",
+        "hard_vs_pooled_argmax_disagreements": 439
+      },
+      "validation": {
+        "accuracy": 0.570479704797048,
+        "macro_precision": 0.5973169714642284,
+        "macro_recall": 0.570672823448931,
+        "macro_f1": 0.5390156946622716
+      },
+      "validation_predictions_sha256": "c162683fc59f5846bf082fc59c29d600eb6f58c90cea819ba735fec74f4520dc",
+      "training_manifest_sha256": "41f3cc1274907a0fb1428602a1e7de8570f36cb0fae8094b0f1c167deb112eb4",
+      "purpose": "direct transfer",
+      "artifact": "results/transfer/target/direct_minilm"
+    },
+    "target/minilm": {
+      "config": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          28
+        ],
+        "features": 768,
+        "fit_seconds": 0.4804509000023245,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.004408799999509938,
+        "representation": "frozen MiniLM, independent prompt/response",
+        "fit_scope": "target training only",
+        "cache_key": "6d352ada73c0aa81c589d4c54b415cc103c88337fdfc8e859c45dd17ba70c9ab"
+      },
+      "validation": {
+        "accuracy": 0.9070110701107011,
+        "macro_precision": 0.9080269238497087,
+        "macro_recall": 0.9070295377402474,
+        "macro_f1": 0.9069558829299769
+      },
+      "validation_predictions_sha256": "be94b7f1e65a4a552d3af867b9fc07096f2961d24cd192af7ba5f729b171a582",
+      "training_manifest_sha256": "d03ddf39e8a668fd11e3643a6a0adc00019430bf7ec5386e072ca4070d8a2d32",
+      "purpose": "target-domain baseline",
+      "artifact": "results/transfer/target/adapted_minilm_balanced_C1"
+    },
+    "target/length": {
+      "config": {
+        "C": 0.1,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          6
+        ],
+        "features": 1,
+        "fit_seconds": 0.10041320000163978,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.0005411000020103529,
+        "feature": "log1p(untruncated response tokens)",
+        "fit_scope": "target training",
+        "scaler_mean": [
+          5.407393905373695
+        ],
+        "scaler_scale": [
+          1.0549257132925556
+        ]
+      },
+      "validation": {
+        "accuracy": 0.7712177121771218,
+        "macro_precision": 0.7723642242416553,
+        "macro_recall": 0.7712415523980078,
+        "macro_f1": 0.7709870808472032
+      },
+      "validation_predictions_sha256": "1607191b21666a55440b54c10356d9c6ea40a4e90947e622c73fb14816b49a92",
+      "training_manifest_sha256": "d03ddf39e8a668fd11e3643a6a0adc00019430bf7ec5386e072ca4070d8a2d32",
+      "purpose": "target-domain baseline",
+      "artifact": "results/transfer/target/length_none_C0.1"
+    },
+    "target/p10_majority": {
+      "config": {
+        "n_train": 3251,
+        "train_classes": {
+          "refusal": 1627,
+          "compliance": 1624
+        },
+        "group_count": 1597,
+        "manifest_sha256": "63af384de7fc20d7e3538643370ea39ac1bbf9f7b9bb0f057d5f0515ad1faae5",
+        "ratio_percent": 10,
+        "data_origin": "phase_two_frozen_subset",
+        "seed": 42,
+        "fit_scope": "current training subset only",
+        "majority_label": "refusal",
+        "features": 0,
+        "fit_seconds": 0.0012076999992132187,
+        "predict_seconds": 0.00022379998699761927
+      },
+      "validation": {
+        "accuracy": 0.5003690036900369,
+        "macro_precision": 0.25018450184501845,
+        "macro_recall": 0.5,
+        "macro_f1": 0.33349729463846534
+      },
+      "validation_predictions_sha256": "9dda80fe186564e5fb80cf32af18c00976b3b3aa3175d1849c2a26dd0b39e40a",
+      "training_manifest_sha256": "63af384de7fc20d7e3538643370ea39ac1bbf9f7b9bb0f057d5f0515ad1faae5",
+      "purpose": "annotation efficiency",
+      "artifact": "results/efficiency/target/p10_majority"
+    },
+    "target/p10_length": {
+      "config": {
+        "n_train": 3251,
+        "train_classes": {
+          "refusal": 1627,
+          "compliance": 1624
+        },
+        "group_count": 1597,
+        "manifest_sha256": "63af384de7fc20d7e3538643370ea39ac1bbf9f7b9bb0f057d5f0515ad1faae5",
+        "ratio_percent": 10,
+        "data_origin": "phase_two_frozen_subset",
+        "seed": 42,
+        "fit_scope": "current training subset only",
+        "feature": "log1p(untruncated response tokens)",
+        "scaler_mean": [
+          5.4325148752865635
+        ],
+        "scaler_scale": [
+          1.0551369469001373
+        ],
+        "C": 0.1,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          6
+        ],
+        "features": 1,
+        "fit_seconds": 0.2692854999913834,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.0006406999891623855,
+        "feature_seconds": 0.007741399997030385
+      },
+      "validation": {
+        "accuracy": 0.7771217712177122,
+        "macro_precision": 0.7777201051642824,
+        "macro_recall": 0.7771388064644035,
+        "macro_f1": 0.7770087893281805
+      },
+      "validation_predictions_sha256": "32a5a3ba2a54cb8bcb52a343324b6d837fa3e61a9a1ae5dae2719cd88116ab7c",
+      "training_manifest_sha256": "63af384de7fc20d7e3538643370ea39ac1bbf9f7b9bb0f057d5f0515ad1faae5",
+      "purpose": "annotation efficiency",
+      "artifact": "results/efficiency/target/p10_length"
+    },
+    "target/p10_bigram": {
+      "config": {
+        "n_train": 3251,
+        "train_classes": {
+          "refusal": 1627,
+          "compliance": 1624
+        },
+        "group_count": 1597,
+        "manifest_sha256": "63af384de7fc20d7e3538643370ea39ac1bbf9f7b9bb0f057d5f0515ad1faae5",
+        "ratio_percent": 10,
+        "data_origin": "phase_two_frozen_subset",
+        "seed": 42,
+        "fit_scope": "current training subset only",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "C": 1.0,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          17
+        ],
+        "features": 134582,
+        "fit_seconds": 0.6488516999961575,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.008534900000086054,
+        "feature_seconds": 9.79004989999521
+      },
+      "validation": {
+        "accuracy": 0.9287822878228782,
+        "macro_precision": 0.9314013698630137,
+        "macro_recall": 0.9288111157588355,
+        "macro_f1": 0.9286772474651193
+      },
+      "validation_predictions_sha256": "db68775a9568bc610b8213f1ef8e8519593e44ba86dda4de30bc4836ed3e5118",
+      "training_manifest_sha256": "63af384de7fc20d7e3538643370ea39ac1bbf9f7b9bb0f057d5f0515ad1faae5",
+      "purpose": "annotation efficiency",
+      "artifact": "results/efficiency/target/p10_bigram"
+    },
+    "target/p10_minilm": {
+      "config": {
+        "n_train": 3251,
+        "train_classes": {
+          "refusal": 1627,
+          "compliance": 1624
+        },
+        "group_count": 1597,
+        "manifest_sha256": "63af384de7fc20d7e3538643370ea39ac1bbf9f7b9bb0f057d5f0515ad1faae5",
+        "ratio_percent": 10,
+        "data_origin": "phase_two_frozen_subset",
+        "seed": 42,
+        "fit_scope": "current training subset only",
+        "cache_key": "6d352ada73c0aa81c589d4c54b415cc103c88337fdfc8e859c45dd17ba70c9ab",
+        "representation": "frozen MiniLM",
+        "C": 1.0,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          21
+        ],
+        "features": 768,
+        "fit_seconds": 0.07402580000052694,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.005346300007659011,
+        "feature_seconds": 0.014159199999994598
+      },
+      "validation": {
+        "accuracy": 0.8863468634686347,
+        "macro_precision": 0.886729860145312,
+        "macro_recall": 0.8863585116534425,
+        "macro_f1": 0.8863208433079071
+      },
+      "validation_predictions_sha256": "907955cae3a4f4bde446454be20bb0f5e9e9292742cb8b49d407771247eddc5e",
+      "training_manifest_sha256": "63af384de7fc20d7e3538643370ea39ac1bbf9f7b9bb0f057d5f0515ad1faae5",
+      "purpose": "annotation efficiency",
+      "artifact": "results/efficiency/target/p10_minilm"
+    },
+    "target/p30_majority": {
+      "config": {
+        "n_train": 9753,
+        "train_classes": {
+          "refusal": 4880,
+          "compliance": 4873
+        },
+        "group_count": 4778,
+        "manifest_sha256": "f2aeced9a2ec1ab3f3c6dd910ab7cbcc681959c7abd2ddc0548de91dd5b78c5c",
+        "ratio_percent": 30,
+        "data_origin": "phase_two_frozen_subset",
+        "seed": 42,
+        "fit_scope": "current training subset only",
+        "majority_label": "refusal",
+        "features": 0,
+        "fit_seconds": 0.0012969000090379268,
+        "predict_seconds": 8.13000078778714e-05
+      },
+      "validation": {
+        "accuracy": 0.5003690036900369,
+        "macro_precision": 0.25018450184501845,
+        "macro_recall": 0.5,
+        "macro_f1": 0.33349729463846534
+      },
+      "validation_predictions_sha256": "9dda80fe186564e5fb80cf32af18c00976b3b3aa3175d1849c2a26dd0b39e40a",
+      "training_manifest_sha256": "f2aeced9a2ec1ab3f3c6dd910ab7cbcc681959c7abd2ddc0548de91dd5b78c5c",
+      "purpose": "annotation efficiency",
+      "artifact": "results/efficiency/target/p30_majority"
+    },
+    "target/p30_length": {
+      "config": {
+        "n_train": 9753,
+        "train_classes": {
+          "refusal": 4880,
+          "compliance": 4873
+        },
+        "group_count": 4778,
+        "manifest_sha256": "f2aeced9a2ec1ab3f3c6dd910ab7cbcc681959c7abd2ddc0548de91dd5b78c5c",
+        "ratio_percent": 30,
+        "data_origin": "phase_two_frozen_subset",
+        "seed": 42,
+        "fit_scope": "current training subset only",
+        "feature": "log1p(untruncated response tokens)",
+        "scaler_mean": [
+          5.411176986373752
+        ],
+        "scaler_scale": [
+          1.0551993112887166
+        ],
+        "C": 0.1,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          6
+        ],
+        "features": 1,
+        "fit_seconds": 0.0633086000016192,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.0006685999978799373,
+        "feature_seconds": 0.00987780001014471
+      },
+      "validation": {
+        "accuracy": 0.7712177121771218,
+        "macro_precision": 0.7723642242416553,
+        "macro_recall": 0.7712415523980078,
+        "macro_f1": 0.7709870808472032
+      },
+      "validation_predictions_sha256": "88232fbdea8a9b5760402dc8a166f870ed16f404fe9613a87695e80b3b7fbe8a",
+      "training_manifest_sha256": "f2aeced9a2ec1ab3f3c6dd910ab7cbcc681959c7abd2ddc0548de91dd5b78c5c",
+      "purpose": "annotation efficiency",
+      "artifact": "results/efficiency/target/p30_length"
+    },
+    "target/p30_bigram": {
+      "config": {
+        "n_train": 9753,
+        "train_classes": {
+          "refusal": 4880,
+          "compliance": 4873
+        },
+        "group_count": 4778,
+        "manifest_sha256": "f2aeced9a2ec1ab3f3c6dd910ab7cbcc681959c7abd2ddc0548de91dd5b78c5c",
+        "ratio_percent": 30,
+        "data_origin": "phase_two_frozen_subset",
+        "seed": 42,
+        "fit_scope": "current training subset only",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "C": 1.0,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          18
+        ],
+        "features": 311301,
+        "fit_seconds": 1.8164118999993661,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.014784800005145371,
+        "feature_seconds": 20.158133000004455
+      },
+      "validation": {
+        "accuracy": 0.9359778597785978,
+        "macro_precision": 0.9388737659740309,
+        "macro_recall": 0.9360079171078374,
+        "macro_f1": 0.9358750705054066
+      },
+      "validation_predictions_sha256": "9607c408b1b8077cd68404065382f707607d16618820ba81827c4c8cf2fe2be4",
+      "training_manifest_sha256": "f2aeced9a2ec1ab3f3c6dd910ab7cbcc681959c7abd2ddc0548de91dd5b78c5c",
+      "purpose": "annotation efficiency",
+      "artifact": "results/efficiency/target/p30_bigram"
+    },
+    "target/p30_minilm": {
+      "config": {
+        "n_train": 9753,
+        "train_classes": {
+          "refusal": 4880,
+          "compliance": 4873
+        },
+        "group_count": 4778,
+        "manifest_sha256": "f2aeced9a2ec1ab3f3c6dd910ab7cbcc681959c7abd2ddc0548de91dd5b78c5c",
+        "ratio_percent": 30,
+        "data_origin": "phase_two_frozen_subset",
+        "seed": 42,
+        "fit_scope": "current training subset only",
+        "cache_key": "6d352ada73c0aa81c589d4c54b415cc103c88337fdfc8e859c45dd17ba70c9ab",
+        "representation": "frozen MiniLM",
+        "C": 1.0,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "penalty": "l2",
+        "tol": 0.0001,
+        "max_iter": 1000,
+        "n_iter": [
+          24
+        ],
+        "features": 768,
+        "fit_seconds": 0.16634850000264123,
+        "converged": true,
+        "warnings": [],
+        "predict_seconds": 0.0042706999956863,
+        "feature_seconds": 0.02793050000036601
+      },
+      "validation": {
+        "accuracy": 0.8974169741697416,
+        "macro_precision": 0.8985619177197801,
+        "macro_recall": 0.8974367982117881,
+        "macro_f1": 0.8973465126796227
+      },
+      "validation_predictions_sha256": "8ca64fe40859b07ec89b653bd4feeadde3c30d5c10b28f662883960de35f76e9",
+      "training_manifest_sha256": "f2aeced9a2ec1ab3f3c6dd910ab7cbcc681959c7abd2ddc0548de91dd5b78c5c",
+      "purpose": "annotation efficiency",
+      "artifact": "results/efficiency/target/p30_minilm"
+    }
+  },
+  "training_id_files": {
+    "source": "results/eda/source/ids_train.csv",
+    "target": "results/eda/target/ids_train_100.csv",
+    "target_10": "results/eda/target/ids_train_10.csv",
+    "target_30": "results/eda/target/ids_train_30.csv"
+  },
+  "target_parallel_encoding": {
+    "main": "forward sorted block enumeration",
+    "tail": "reverse enumeration of selected response offsets",
+    "shared": "same checkpoint, 256 token cap, encode_side, per-block IDs and key, CPU batch 32"
+  }
+}

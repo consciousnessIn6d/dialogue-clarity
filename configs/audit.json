@@ -1,0 +1,16 @@
+{
+  "source": {
+    "revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+    "train": "data/train-00000-of-00001.parquet",
+    "test": "data/test-00000-of-00001.parquet"
+  },
+  "target": {
+    "revision": "d29c47f41c8b51348b5c8e8c81c039b3132b66d1",
+    "train": "train/wildguard_train.parquet",
+    "test": "test/wildguard_test.parquet"
+  },
+  "tokenizer_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "validation_fraction": 0.15,
+  "near_cosine": 0.9,
+  "near_min_words": 12
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "majority": ["majority", "baseline"],
+    "unigram_balanced": ["unigram_balanced_C1", "baseline"],
+    "bigram_balanced": ["bigram_balanced_C1", "baseline"],
+    "unigram_none": ["unigram_none_C1", "baseline"],
+    "bigram_none": ["bigram_none_C1", "baseline"],
+    "minilm_none": ["A", "ablation"],
+    "minilm_balanced": ["B", "ablation"],
+    "segmented_none": ["C", "ablation"],
+    "segmented_balanced": ["D", "ablation"]
+  },
+  "primary_source": ["unigram_balanced", "minilm_balanced"],
+  "target": {
+    "majority": "majority",
+    "unigram": "unigram_none_C1",
+    "bigram": "bigram_none_C1",
+    "direct_tfidf": "direct_tfidf",
+    "direct_minilm": "direct_minilm",
+    "minilm": "adapted_minilm_balanced_C1",
+    "length": "length_none_C0.1"
+  },
+  "budgets": [10, 30, 100],
+  "hypotheses": [
+    "Frozen pretrained features improve source Macro-F1 over the selected word baseline.",
+    "Class weighting improves source Clear Non-Reply recall at fixed representation and C.",
+    "Answer segmentation improves source long-answer Macro-F1, with a greater gain than for short answers.",
+    "Direct hard transfer exceeds the target majority baseline but underperforms target-domain training.",
+    "Full response length has predictive value, but text models outperform a length-only baseline.",
+    "More annotations improve the two target text models, with lower Macro-F1 gain per added sample in the second interval."
+  ]
+}
